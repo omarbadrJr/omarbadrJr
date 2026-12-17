@@ -7,21 +7,6 @@
 - 👨🏻‍💻 <em>Curios Software Engineer , DS & AI Student @ ANU</em>
 
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=omarbadrjr&theme=github-dark&mode=dark" alt="omarbadrjr's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=omarbadrjr&theme=nightowl&hide_border=true&cache_seconds=86400" alt="omarbadrjr's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=omarbadrjr&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=omarbadrjr&theme=github-dark&mode=dark" alt="Omar Hany Badr's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=omarbadrjr&theme=github-dark&mode=dark" alt="omarbadrjr's Activity Graph" />
-</p>
 
 
 
